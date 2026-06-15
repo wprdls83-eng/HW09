@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\GitStudy\\HW09\\HW09\\Source\\HW09\\HW09.Build.cs",
+		"C:\\GitStudy\\HW09\\HW09\\Source\\HW09.Target.cs",
+		"C:\\GitStudy\\HW09\\HW09\\Source\\HW09Editor.Target.cs"
+	],
+	"EngineVersion": "5.5.4"
+}

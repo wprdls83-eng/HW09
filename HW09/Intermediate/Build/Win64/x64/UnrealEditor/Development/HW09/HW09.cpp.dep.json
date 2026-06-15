@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\gitstudy\\hw09\\hw09\\source\\hw09\\hw09.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\gitstudy\\hw09\\hw09\\intermediate\\build\\win64\\x64\\hw09editor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\gitstudy\\hw09\\hw09\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\hw09\\definitions.hw09.h",
+            "c:\\gitstudy\\hw09\\hw09\\source\\hw09\\hw09.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

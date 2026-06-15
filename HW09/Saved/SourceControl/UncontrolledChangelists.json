@@ -1,0 +1,19 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/GitStudy/HW09/HW09/Content/Maps/NewMap.umap",
+				"C:/GitStudy/HW09/HW09/Content/Maps/Game.umap",
+				"C:/GitStudy/HW09/HW09/Content/Blueprint/BP_SSK_GameModeBase.uasset",
+				"C:/GitStudy/HW09/HW09/Content/Blueprint/Game/BP_SSK_GameModeBase.uasset",
+				"C:/GitStudy/HW09/HW09/Content/Blueprint/Game/BP_SSK_PlayerState.uasset",
+				"C:/GitStudy/HW09/HW09/Content/Blueprint/Player/BP_SSK_PlayerController.uasset",
+				"C:/GitStudy/HW09/HW09/Content/Blueprint/Widget/WBP_Chat.uasset",
+				"C:/GitStudy/HW09/HW09/Content/Blueprint/Widget/WBP_Result.uasset"
+			]
+		}
+	]
+}
